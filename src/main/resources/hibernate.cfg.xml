@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-configuration>
+    <session-factory>
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/computercenter_v2?serverTimezone=UTC</property>
+        <!-- Compte didàctic públic, només per a la base local de pràctiques. -->
+        <property name="hibernate.connection.username">ra3_alumne</property>
+        <property name="hibernate.connection.password">hybernate2026</property>
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- TODO RA3-ISSUE-03: registrar les entitats ORM necessaries. -->
+        <!-- Exemple esperat quan l'issue estigui resolt:
+        <mapping class="model.Product"/>
+        <mapping class="model.ProductHistory"/>
+        <mapping class="model.Client"/>
+        <mapping class="model.Employee"/>
+        <mapping class="model.Sale"/>
+        -->
+    </session-factory>
+</hibernate-configuration>

@@ -1,0 +1,12 @@
+# Sortides de compilació i configuració local de l'IDE.
+/target/
+/bin/
+/.classpath
+/.project
+/.settings/
+
+# Fitxers locals que poden contenir secrets; el projecte no els carrega automàticament.
+.env
+.env.*
+*.local
+hibernate.local.cfg.xml
